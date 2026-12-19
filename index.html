@@ -1,18 +1,24 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Page Title</title>
-<link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Telephone Number Validator</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <input type="text" id="user-input" name="fname">
-  <button type="button" id="check-btn">Check</button> 
-  <button type="button" id="clear-btn">Clear</button> 
-  <div id="results-div">
-    <p id="results-div">
-      <span id="results-div">  </span>
-    </p>
-  </div>
-   <script src="scripts.js"></script> 
+  <main class="container">
+    <h1>Telephone Number Validator</h1>
+    <form>
+      <label for="user-input">US phone number</label>
+      <input type="tel" id="user-input" name="phone" autocomplete="tel">
+      <div class="buttons">
+        <button type="submit" id="check-btn">Check</button>
+        <button type="button" id="clear-btn">Clear</button>
+      </div>
+    </form>
+    <div id="results-div" aria-live="polite"></div>
+  </main>
+  <script src="scripts.js"></script>
 </body>
-</html> 
+</html>
